@@ -1,1 +1,1 @@
-# QM-2---Assessed-Querstions-UCL
+# QM-2---Assessed-Questions-UCL
